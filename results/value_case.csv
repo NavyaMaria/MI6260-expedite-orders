@@ -1,0 +1,4 @@
+scenario,success rate,late avoided per 100 upgrades,net value per 100 upgrades,net value per year after running cost,of which due to the model (vs random)
+low,0.3,12.3,-306.6,-8905,19.6
+central,0.5,20.6,22.3,-4716,32.7
+high,0.7,28.8,351.3,-526,45.7

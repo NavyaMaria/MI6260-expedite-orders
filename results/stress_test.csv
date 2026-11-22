@@ -1,0 +1,5 @@
+,before (no disruption),during disruption
+late rate of all orders (%),39.484,62.087
+random picks: late per 100 upgrades,39.453,62.167
+model picks: late per 100 upgrades,41.117,62.582
+model AUC,0.51,0.509
