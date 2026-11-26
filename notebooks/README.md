@@ -1,1 +1,1 @@
-Notebooks go here. One per person, e.g. 03_model_navya.ipynb, message: Add notebooks folder
+Modelling notebook: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NavyaMaria/MI6260-expedite-orders/blob/main/notebooks/04_modelling_navya_varnikha.ipynb)
